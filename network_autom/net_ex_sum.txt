@@ -1,0 +1,16 @@
+This script implements a secure, robust network host reachability tester (ping sweeper). It replaces the unsafe os.system() approach with Python's subprocess module to eliminate command injection vulnerabilities. The program accepts a user‑supplied IP address (IPv4 or IPv6), validates it using the ipaddress module, sends a single ICMP echo request (ping -c 1) with a 3‑second timeout, and reports the result with color‑coded output (green for up, red for down).
+
+
+Key technical differentiators:
+
+    No shell involvement → immune to injection attacks like 8.8.8.8; rm -rf /.
+    Built‑in timeout prevents hanging on unresponsive hosts.
+    Proper exception handling for validation and subprocess errors.
+    Clean, modular design with a reusable ping_ip() function.
+
+Performance & reliability:
+
+    Average execution time ~3 seconds (timeout bound).
+    Compatible with Python 3.6+ on Linux, macOS, and Windows (with minor ping flag adjustments if needed).
+
+Use cases: Quick network diagnostics, classroom demonstration of secure subprocess usage, or as a building block for a larger monitoring tool.
