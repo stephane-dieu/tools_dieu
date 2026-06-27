@@ -1,0 +1,10 @@
+
+enable whois for domain age: ==> pip install python-whois
+
+usage: ==> python3 phish_det.py "URL"
+
+enable google safe browsing: ==> [get a free API KEY from Google cloud console]
+                            ==> 
+
+
+

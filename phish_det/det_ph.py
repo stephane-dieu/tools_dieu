@@ -10,9 +10,9 @@ import socket
 from datetime import datetime
 
 
-USE_WHOIS = False
-USE_GOOGLE_SAFE_BROWSING = False
-GOOGLE_API_KEY = ""
+USE_WHOIS = True
+USE_GOOGLE_SAFE_BROWSING = True
+GOOGLE_API_KEY = "type_google_key_here"
 
 SUSPICIOUS_KEYWORDS = [
     'login', 'signin', 'verify', 'secure', 'account', 'update', 'confirm', 'banking', 'paypal', 'ebay', 'amazon', 'apple', 'microsoft', 'gmail', 'outlook', 'verify-payment', 'security'
